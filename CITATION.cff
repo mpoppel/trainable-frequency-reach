@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "How Far Can a Trainable Frequency Move? Code, data and Lean proofs"
+type: software
+license: MIT
+authors:
+  - family-names: Poppel
+    given-names: Michael
+    affiliation: "LMU Munich; Aqarios GmbH"
+  - family-names: Baumann
+    given-names: Markus
+    affiliation: "LMU Munich"
+  - family-names: Wölckert
+    given-names: Sebastian
+    affiliation: "LMU Munich"
+  - family-names: Linnhoff-Popien
+    given-names: Claudia
+    affiliation: "LMU Munich"
+  - family-names: Stein
+    given-names: Jonas
+    affiliation: "LMU Munich"
